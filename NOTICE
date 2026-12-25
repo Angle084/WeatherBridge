@@ -1,0 +1,13 @@
+WeatherBridge
+Copyright 2026 Angle084
+
+WeatherBridge is an independent project and is not affiliated with Xiaomi.
+The bundled profile image identifies the author and is not licensed as source code.
+Xiaomi Weather and System SDK are not distributed with this project.
+
+Software used by the app includes AndroidX and Jetpack Compose (The Android Open
+Source Project), Kotlin and kotlinx.coroutines (JetBrains and contributors),
+Miuix (compose-miuix-ui contributors), and libxposed service (libxposed
+contributors). These components are distributed under the Apache License 2.0.
+The Gradle Wrapper in the source distribution is provided by Gradle, Inc.
+Third-party components remain under their respective licenses.

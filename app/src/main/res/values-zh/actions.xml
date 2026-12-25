@@ -1,0 +1,33 @@
+<resources>
+    <string name="restart_title">快捷重启</string>
+    <string name="root_checking">正在检查 Root 权限…</string>
+    <string name="root_granted">Root 已授权</string>
+    <string name="root_denied">请在 Root 管理器中授权 WeatherBridge 后再重启。</string>
+    <string name="root_missing">未检测到可用的 Root，可手动重启对应应用。</string>
+    <string name="root_timeout">授权超时，请检查 Root 管理器。</string>
+    <string name="root_retry">重新检查</string>
+    <string name="restart_warning">重启 System SDK 可能短暂影响其他小米服务。重启天气会重新打开天气首页。</string>
+    <string name="restart_core">重启 System SDK</string>
+    <string name="restart_weather">重启天气</string>
+    <string name="first_update">旧版模块不支持热重载，本次升级需先重启一次 System SDK。</string>
+    <string name="reload_hint">模块更新后，框架会尝试热重载 System SDK 中的模块。天气原生代码更新后仍需重启天气。</string>
+    <string name="reload_available">System SDK 有待加载的更新，可免 Root 热重载。天气原生代码更新后仍需重启天气。</string>
+    <string name="reload_core">热重载 System SDK 中的模块</string>
+    <string name="reload_busy">框架正在热重载模块。</string>
+    <string name="reload_failed">热重载失败，请重启 System SDK。</string>
+    <string name="reload_unavailable">暂无可热重载的更新，请刷新状态或重启 System SDK。</string>
+    <string name="reload_done">已热重载 System SDK 中的模块。</string>
+    <string name="working">正在处理…</string>
+    <string name="sdk_done">System SDK 已在新进程中运行。</string>
+    <string name="weather_done">天气已在新进程中运行。</string>
+    <string name="sdk_waiting">System SDK 尚未启动，重新打开地图即可唤起。</string>
+    <string name="action_failed">未能确认重启成功，请检查 Root 权限或手动重启。</string>
+    <string name="action_timeout">操作超时，请先刷新状态再重试。</string>
+    <string name="close">关闭</string>
+    <string name="follow_system">跟随系统</string>
+    <string name="language_unavailable">无法打开系统语言设置。</string>
+    <string name="partial_scope">天气作用域未授权</string>
+    <string name="partial_hint">在 LSPosed 中勾选天气后，可使用降水雷达。</string>
+    <string name="reload_short">正在热重载</string>
+    <string name="pending_update">待加载更新</string>
+</resources>

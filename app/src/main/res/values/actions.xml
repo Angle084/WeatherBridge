@@ -1,0 +1,33 @@
+<resources>
+    <string name="restart_title">Restart apps</string>
+    <string name="root_checking">Checking Root access…</string>
+    <string name="root_granted">Root access granted</string>
+    <string name="root_denied">Grant WeatherBridge access in your Root manager to restart apps.</string>
+    <string name="root_missing">Root is unavailable. You can still restart the apps manually.</string>
+    <string name="root_timeout">Root check timed out. Check your Root manager.</string>
+    <string name="root_retry">Check again</string>
+    <string name="restart_warning">Restarting System SDK may briefly interrupt other Xiaomi services. Restarting Weather reopens its home screen.</string>
+    <string name="restart_core">Restart System SDK</string>
+    <string name="restart_weather">Restart Weather</string>
+    <string name="first_update">The previous module cannot reload. Restart System SDK once after upgrading.</string>
+    <string name="reload_hint">After an update, LSPosed can reload the module in System SDK. Native changes still require restarting Weather.</string>
+    <string name="reload_available">An update is pending in System SDK. You can reload it without Root. Restart Weather for native changes.</string>
+    <string name="reload_core">Reload module in System SDK</string>
+    <string name="reload_busy">The framework is reloading the module.</string>
+    <string name="reload_failed">Reload failed. Restart System SDK manually.</string>
+    <string name="reload_unavailable">No compatible pending update. Refresh or restart System SDK.</string>
+    <string name="reload_done">Module reloaded in System SDK.</string>
+    <string name="working">Working…</string>
+    <string name="sdk_done">System SDK is running in a new process.</string>
+    <string name="weather_done">Weather is running in a new process.</string>
+    <string name="sdk_waiting">System SDK is not running yet. Reopen a map to start it.</string>
+    <string name="action_failed">Could not confirm the restart. Check Root or restart the app manually.</string>
+    <string name="action_timeout">Timed out. Refresh status before trying again.</string>
+    <string name="close">Close</string>
+    <string name="follow_system">System default</string>
+    <string name="language_unavailable">System language settings are unavailable.</string>
+    <string name="partial_scope">Weather scope missing</string>
+    <string name="partial_hint">Select Weather in LSPosed for rain radar.</string>
+    <string name="reload_short">Reloading</string>
+    <string name="pending_update">Update pending</string>
+</resources>
